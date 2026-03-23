@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FMV Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>FMV</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <div class="home-content">
+                <div class="profile-section">
+                    <div class="profile-image">
+                        <img src="images/fmv profile.png" alt="Franklin M. Vigil" id="profileImg">
+                    </div>
+                    <h1>Frontend Web Developer</h1>
+                    <p class="intro-text">
+                        Hi, I'm Franklin M. Vigil, and I'm a frontend web developer specializing in creating websites and web applications with MERN and Laravel Vue stack.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://github.com/frankvig11" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/franklin-vigil-52539032a/" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.facebook.com/franklinnnnnnnnnnnnnn" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I'm currently studying at University of Caloocan North and taking my 4th year as a computer science student. Through my experience, I started to like creating websites and web apps and taking the role of a frontend developer. As I gain more experience, I want to expand my skills in order to work on backend and hopefully become a fullstack web developer in the future.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Slider Section -->
+    <section class="image-slider-section">
+        <div class="container">
+            <div class="image-slider">
+                <div class="slider-wrapper">
+                    <div class="slide active">
+                        <img src="images/slider 1.png" alt="Portfolio Image 1">
+                        <div class="slide-content">
+                            <h3>Development Process</h3>
+                            <p>Behind the scenes of creating web applications</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/slider 2.png" alt="Portfolio Image 2">
+                        <div class="slide-content">
+                            <h3>Team Collaboration</h3>
+                            <p>Working with senior developers and team members</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/dts dashboard.png" alt="Portfolio Image 3">
+                        <div class="slide-content">
+                            <h3>Project Results</h3>
+                            <p>Successful implementation and deployment</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Navigation arrows -->
+                <div class="slider-nav">
+                    <button class="nav-btn prev-btn" onclick="changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="nav-btn next-btn" onclick="changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Slide indicators -->
+                <div class="slider-indicators">
+                    <span class="indicator active" onclick="currentSlide(1)"></span>
+                    <span class="indicator" onclick="currentSlide(2)"></span>
+                    <span class="indicator" onclick="currentSlide(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-list">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div class="company-logo">
+                            <img src="images/nfalogo.png" alt="NFA Logo" class="logo-img">
+                        </div>
+                        <div class="experience-info">
+                            <h3>Frontend Web Developer - Internship</h3>
+                            <h4>National Food Authority Central Office</h4>
+                            <p class="duration">Jun 2025 - Sep 2025 · 4 months - Hybrid</p>
+                            <p class="location">Quezon City, Philippines</p>
+                        </div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Collaborated with the NFA IT Department to transform their manual paperwork process into a functional DTS prototype, alongside senior developers to establish a strong foundation for the system.</p>
+                    </div>
+                    <div class="experience-scope">
+                        <strong>Scope:</strong>
+                        <ul>
+                            <li>Role-based access: Viewer, Encoder and SuperAdmin</li>
+                            <li>Document Routing within the NFA Department</li>
+                            <li>Time & Recipient Tracking</li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            
+            <!-- Skill Categories -->
+            <div class="skill-categories">
+                <div class="skill-category-card">
+                    <div class="skill-category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Specializes in Frontend development</p>
+                </div>
+                
+                <div class="skill-category-card">
+                    <div class="skill-category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX</h3>
+                    <p>User interface & Experience design</p>
+                </div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Tech Stack</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Vue</span>
+                        <span class="skill-tag">Inertia</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <!-- Project Filter Buttons -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="associated">Associated</button>
+                <button class="filter-btn" data-filter="personal">Personal</button>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="projects-container">
+                <div class="project-card" data-category="associated" onclick="openModal('rcv-modal')">
+                    <div class="project-image">
+                        <img src="images/RCV landing.png" alt="RCV Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h4>RCV</h4>
+                            <span class="project-tag">Associated</span>
+                        </div>
+                        <p>Regulatory Compliance Verification is a Web3 application for a thesis project, featuring mobile and kiosk integration
+                        using OCR and blockchain technology. Click to view more details.</p>
+                        <div class="project-tech-badges">
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Express.js</span>
+                            <span class="tech-badge">React.js</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Firebase</span>
+                            <span class="tech-badge">Redis</span>
+                            <span class="tech-badge">Dart</span>
+                            <span class="tech-badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="associated" onclick="openModal('nfa-modal')">
+                    <div class="project-image">
+                        <img src="images/dts login.png" alt="NFA DTS Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h4>DTS</h4>
+                            <span class="project-tag">Associated</span>
+                        </div>
+                        <p>Document Tracking System was developed during my NFA Internship to digitize their manual paperwork processes. Click to view more details.</p>
+                        <div class="project-tech-badges">
+                            <span class="tech-badge">Laravel</span>
+                            <span class="tech-badge">Inertia</span>
+                            <span class="tech-badge">Vue.js</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Personal Projects Message -->
+                <div class="no-projects-message" data-category="personal" style="display: none;">
+                    <p>No projects available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            
+            <!-- Certificate Tabs -->
+            <div class="cert-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showCertTab('all')">
+                        All (9)
+                    </button>
+                    <button class="tab-btn" onclick="showCertTab('sololearn')">
+                        SoloLearn (6)
+                    </button>
+                    <button class="tab-btn" onclick="showCertTab('postman')">
+                        Postman (1)
+                    </button>
+                    <button class="tab-btn" onclick="showCertTab('simplilearn')">
+                        Simplilearn (2)
+                    </button>
+                </div>
+
+                <!-- All Certificates Table -->
+                <div class="cert-tab-content active" id="all-tab">
+                    <div class="cert-table">
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-html.png" alt="HTML Certificate" class="cert-img-small">
+                                <span>Introduction to HTML</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-CME91AN3" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-css.png" alt="CSS Certificate" class="cert-img-small">
+                                <span>Introduction to CSS</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-C8TPJAVI" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-js.png" alt="JavaScript Certificate" class="cert-img-small">
+                                <span>Introduction to Javascript</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-AVS3LNUH" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-java.png" alt="Java Certificate" class="cert-img-small">
+                                <span>Introduction to Java</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-H1NGFC3R" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-python.png" alt="Python Certificate" class="cert-img-small">
+                                <span>Introduction to Python</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-LHNPDBZA" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-sql.png" alt="SQL Certificate" class="cert-img-small">
+                                <span>Introduction to SQL</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-EMZCO3OQ" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/ps-api.png" alt="Postman API Certificate" class="cert-img-small">
+                                <span>Postman API Fundamentals</span>
+                            </div>
+                            <a href="https://badges.parchment.com/backpack/badges/6995319688c7553e8d941fe9" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sim-ai.png" alt="AI Certificate" class="cert-img-small">
+                                <span>AI Agents for Beginners</span>
+                            </div>
+                            <a href="https://simpli-web.app.link/e/9BWyJPQUW0b" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sim-cyber.png" alt="Cyber Security Certificate" class="cert-img-small">
+                                <span>Introduction to Cyber Security</span>
+                            </div>
+                            <a href="https://simpli-web.app.link/e/LjINkoyWW0b" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SoloLearn Certificates Table -->
+                <div class="cert-tab-content" id="sololearn-tab">
+                    <div class="cert-table">
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-html.png" alt="HTML Certificate" class="cert-img-small">
+                                <span>Introduction to HTML</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-CME91AN3" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-css.png" alt="CSS Certificate" class="cert-img-small">
+                                <span>Introduction to CSS</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-C8TPJAVI" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-js.png" alt="JavaScript Certificate" class="cert-img-small">
+                                <span>Introduction to Javascript</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-AVS3LNUH" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-java.png" alt="Java Certificate" class="cert-img-small">
+                                <span>Introduction to Java</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-H1NGFC3R" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-python.png" alt="Python Certificate" class="cert-img-small">
+                                <span>Introduction to Python</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-LHNPDBZA" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sl-sql.png" alt="SQL Certificate" class="cert-img-small">
+                                <span>Introduction to SQL</span>
+                            </div>
+                            <a href="https://www.sololearn.com/certificates/CC-EMZCO3OQ" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postman API Certificates Table -->
+                <div class="cert-tab-content" id="postman-tab">
+                    <div class="cert-table">
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/ps-api.png" alt="Postman API Certificate" class="cert-img-small">
+                                <span>Postman API Fundamentals</span>
+                            </div>
+                            <a href="https://badges.parchment.com/backpack/badges/6995319688c7553e8d941fe9" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simplilearn Certificates Table -->
+                <div class="cert-tab-content" id="simplilearn-tab">
+                    <div class="cert-table">
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sim-ai.png" alt="AI Certificate" class="cert-img-small">
+                                <span>AI Agents for Beginners</span>
+                            </div>
+                            <a href="https://simpli-web.app.link/e/9BWyJPQUW0b" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                        <div class="cert-row">
+                            <div class="cert-content">
+                                <img src="images/certificates/sim-cyber.png" alt="Cyber Security Certificate" class="cert-img-small">
+                                <span>Introduction to Cyber Security</span>
+                            </div>
+                            <a href="https://simpli-web.app.link/e/LjINkoyWW0b" class="cert-view-btn" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                                View on Web
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <div id="rcv-modal" class="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>RCV - Regulatory Compliance Verification</h2>
+                <span class="close-modal" onclick="closeModal('rcv-modal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-image-large">
+                    <img src="images/RCV landing.png" alt="RCV Project" class="modal-img">
+                </div>
+                <div class="project-details">
+                    <p>Regulatory Compliance Verification is a Web3 application for a thesis project, featuring mobile and kiosk integration
+                    using OCR and blockchain technology. The objective is to detect non-compliant animal feed products based on
+                    Administrative Order No. 12, which requires every animal feed product to display a CFPR Number and LTO Number on its
+                    packaging. This project is a collaboration between UCC and the BAI Department.</p>
+                    
+                    <div class="tech-stack">
+                        <h3>Tech Stack:</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="nfa-modal" class="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>NFA DTS - Document Tracking System</h2>
+                <span class="close-modal" onclick="closeModal('nfa-modal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-image-large">
+                    <img src="images/dts login.png" alt="NFA DTS Project" class="modal-img">
+                </div>
+                <div class="project-details">
+                    <p>Document Tracking System was developed during my NFA Internship to digitize their manual paperwork processes. Under the
+                    guidance of senior developers from the NFA IT Department to follow the required features and adjustments for the system.</p>
+                    
+                    <div class="tech-stack">
+                        <h3>Tech Stack:</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Inertia</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Franklin M. Vigil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
