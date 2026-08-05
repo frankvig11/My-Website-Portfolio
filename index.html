@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
@@ -31,7 +30,6 @@
         </div>
     </nav>
 
-    <!-- Home Section -->
     <section id="home" class="home-section">
         <div class="container">
             <div class="home-content">
@@ -59,19 +57,17 @@
         </div>
     </section>
 
-    <!-- About Me Section -->
     <section id="about" class="about-section">
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
                 <p>
-                    I'm currently studying at University of Caloocan North and taking my 4th year as a computer science student. Through my experience, I started to like creating websites and web apps and taking the role of a frontend developer. As I gain more experience, I want to expand my skills in order to work on backend and hopefully become a fullstack web developer in the future.
+                    I'm a BSCS graduate from University of Caloocan North. Through my experience, I started to like creating websites and web apps and taking the role of a frontend developer. As I gain more experience, I want to expand my skills in order to work on backend and hopefully become a fullstack web developer in the future.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Image Slider Section -->
     <section class="image-slider-section">
         <div class="container">
             <div class="image-slider">
@@ -99,7 +95,6 @@
                     </div>
                 </div>
                 
-                <!-- Navigation arrows -->
                 <div class="slider-nav">
                     <button class="nav-btn prev-btn" onclick="changeSlide(-1)">
                         <i class="fas fa-chevron-left"></i>
@@ -109,7 +104,6 @@
                     </button>
                 </div>
                 
-                <!-- Slide indicators -->
                 <div class="slider-indicators">
                     <span class="indicator active" onclick="currentSlide(1)"></span>
                     <span class="indicator" onclick="currentSlide(2)"></span>
@@ -119,7 +113,6 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
     <section id="experience" class="experience-section">
         <div class="container">
             <h2 class="section-title">Experience</h2>
@@ -153,12 +146,10 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
     <section id="skills" class="skills-section">
         <div class="container">
             <h2 class="section-title">Skills</h2>
             
-            <!-- Skill Categories -->
             <div class="skill-categories">
                 <div class="skill-category-card">
                     <div class="skill-category-icon">
@@ -199,19 +190,16 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
     <section id="projects" class="projects-section">
         <div class="container">
             <h2 class="section-title">Projects</h2>
             
-            <!-- Project Filter Buttons -->
             <div class="project-filters">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="associated">Associated</button>
                 <button class="filter-btn" data-filter="personal">Personal</button>
             </div>
             
-            <!-- Projects Grid -->
             <div class="projects-container">
                 <div class="project-card" data-category="associated" onclick="openModal('rcv-modal')">
                     <div class="project-image">
@@ -257,7 +245,6 @@
                     </div>
                 </div>
                 
-                <!-- Personal Projects Message -->
                 <div class="no-projects-message" data-category="personal" style="display: none;">
                     <p>No projects available</p>
                 </div>
@@ -265,12 +252,10 @@
         </div>
     </section>
 
-    <!-- Certificates Section -->
     <section id="certificates" class="certificates-section">
         <div class="container">
             <h2 class="section-title">Certificates</h2>
             
-            <!-- Certificate Tabs -->
             <div class="cert-tabs">
                 <div class="tab-buttons">
                     <button class="tab-btn active" onclick="showCertTab('all')">
@@ -287,7 +272,6 @@
                     </button>
                 </div>
 
-                <!-- All Certificates Table -->
                 <div class="cert-tab-content active" id="all-tab">
                     <div class="cert-table">
                         <div class="cert-row">
@@ -383,7 +367,6 @@
                     </div>
                 </div>
 
-                <!-- SoloLearn Certificates Table -->
                 <div class="cert-tab-content" id="sololearn-tab">
                     <div class="cert-table">
                         <div class="cert-row">
@@ -449,7 +432,6 @@
                     </div>
                 </div>
 
-                <!-- Postman API Certificates Table -->
                 <div class="cert-tab-content" id="postman-tab">
                     <div class="cert-table">
                         <div class="cert-row">
@@ -465,7 +447,6 @@
                     </div>
                 </div>
 
-                <!-- Simplilearn Certificates Table -->
                 <div class="cert-tab-content" id="simplilearn-tab">
                     <div class="cert-table">
                         <div class="cert-row">
@@ -494,7 +475,6 @@
         </div>
     </section>
 
-    <!-- Project Modals -->
     <div id="rcv-modal" class="project-modal">
         <div class="modal-content">
             <div class="modal-header">
@@ -556,7 +536,6 @@
         </div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Franklin M. Vigil. All rights reserved.</p>
