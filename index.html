@@ -261,9 +261,23 @@
                         </div>
                     </div>
                 </div>
-                
-                <div class="no-projects-message" data-category="personal" style="display: none;">
-                    <p>No projects available</p>
+
+                <div class="project-card" data-category="personal" onclick="openModal('jxbooks-modal')">
+                    <div class="project-image">
+                        <img src="images/jxbooks.png" alt="JXBooks Project" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h4>JXBooks</h4>
+                            <span class="project-tag">Personal</span>
+                        </div>
+                        <p>JXBooks is a web library featuring classic games and practical tools, built entirely with standard HTML, CSS, and JavaScript. Click to view more details.</p>
+                        <div class="project-tech-badges">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Javascript</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -546,6 +560,32 @@
                             <span class="tech-tag">Inertia</span>
                             <span class="tech-tag">Vue.js</span>
                             <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="jxbooks-modal" class="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>JXBooks</h2>
+                <span class="close-modal" onclick="closeModal('jxbooks-modal')">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-image-large">
+                    <img src="images/jxbooks.png" alt="JXBooks Project" class="modal-img">
+                </div>
+                <div class="project-details">
+                    <p>JXBooks is a web library featuring classic games and practical tools, built entirely with standard HTML, CSS, and JavaScript.</p>
+                    
+                    <div class="tech-stack">
+                        <h3>Tech Stack:</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Javascript</span>
                         </div>
                     </div>
                 </div>
